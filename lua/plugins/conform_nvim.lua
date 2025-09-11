@@ -18,6 +18,9 @@ return {
       lua = { "stylua" },
       fish = { "fish_indent" },
       sh = { "shfmt" },
+      bib = { "latexindent" },
+      c = { "clang_format" },
+      cpp = { "clang_format" },
       -- You can add more here, for example:
       -- ["*"] = { "trim_whitespace" },
     },
