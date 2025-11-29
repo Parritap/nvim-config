@@ -4,7 +4,7 @@ return {
   lazy = false,
   opts = {},
   config = function()
-    -- require("jb").setup({transparent = true})
+    -- require("jb").setup({ transparent = true })
     vim.cmd("colorscheme jb")
   end,
 }

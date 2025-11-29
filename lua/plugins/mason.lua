@@ -1,7 +1,13 @@
 return {
   -- ... other plugins ...
-  { "williamboman/mason.nvim" },
-  { "williamboman/mason-lspconfig.nvim" },
+  { "mason-org/mason-lspconfig.nvim" },
   { "neovim/nvim-lspconfig" },
-  -- ... more plugins ...
+  {
+    "mason-org/mason.nvim",
+    opts = {
+      ensure_installed = {
+        "matlab-language-server",
+      },
+    },
+  },
 }
