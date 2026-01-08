@@ -8,7 +8,7 @@ return {
         ltex = {
           settings = {
             ltex = {
-              language = "es", -- Spanish grammar checking
+              language = "en", -- Spanish grammar checking
               checkFrequency = "save", -- or "edit" if you want live checking
               additionalRules = {
                 motherTongue = "es",
